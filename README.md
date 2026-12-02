@@ -40,7 +40,7 @@ under pseudonyms.
 ## Example workflows
 
 - "What have LegalQuants members learned about using AI for contract review?"
-- "Find community discussions on evaluating legal AI tools, with citations."
+- "Find LegalQuants community discussions on evaluating legal AI tools, with citations."
 - "Draft an update to my LegalQuants profile from my latest project, and show me before saving."
 
 ## Support

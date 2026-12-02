@@ -2,7 +2,7 @@
   "name": "legalquants",
   "displayName": "LegalQuants",
   "description": "Search what LegalQuants members know about legal AI: community discussions, curated notes and your member profile. Sign in with your LegalQuants account.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.svg",
   "author": {
     "name": "LegalQuants",
@@ -14,7 +14,7 @@
   "keywords": ["legal", "legal-ai", "legal-engineering", "law", "community", "knowledge"],
   "suggestedPrompts": [
     "What have LegalQuants members learned about using AI for contract review?",
-    "Find community discussions on evaluating legal AI tools, with citations.",
+    "Find LegalQuants community discussions on evaluating legal AI tools, with citations.",
     "Show my LegalQuants profile and what is missing before I can publish it."
   ]
 }
