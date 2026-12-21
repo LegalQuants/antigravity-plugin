@@ -8,7 +8,7 @@ discussed and learned, and help you keep your member profile up to date.
 
 - This plugin is for LegalQuants members with an approved profile. Every tool needs one,
   including the profile tools. Creating an account on the website does not make you a member.
-- Not a member yet? Apply at <https://www.legalquants.com/apply>.
+- Not a member yet? Sign in at <https://www.legalquants.com/account> and request access.
 - If your profile is not approved yet, finish it and submit it for review in the Member Portal
   at <https://www.legalquants.com/portal>. Connect the plugin after it is approved.
 
