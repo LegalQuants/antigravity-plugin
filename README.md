@@ -6,15 +6,20 @@ discussed and learned, and help you keep your member profile up to date.
 
 ## Before you install
 
-- You need a LegalQuants account. Apply at <https://www.legalquants.com>.
-- Community knowledge is open to members with an approved, published profile. If your profile
-  is not published yet, you can still sign in and use the profile tools to finish it.
+- This plugin is for LegalQuants members with an approved profile. Every tool needs one,
+  including the profile tools. Creating an account on the website does not make you a member.
+- Not a member yet? Apply at <https://www.legalquants.com/apply>.
+- If your profile is not approved yet, finish it and submit it for review in the Member Portal
+  at <https://www.legalquants.com/portal>. Connect the plugin after it is approved.
 
 ## Sign in
 
 The plugin connects to `https://www.legalquants.com/mcp`. The first time your agent uses it,
-Antigravity opens a browser window. Sign in with your LegalQuants account. There is no API key
-to copy.
+Antigravity opens a browser window. Sign in with the email LegalQuants has on file for
+you. There is no API key to copy.
+
+If you sign in and the connection is still refused, that account is not linked to an approved
+member profile. Check that you used the right email, or see "Before you install".
 
 ## What is included
 
